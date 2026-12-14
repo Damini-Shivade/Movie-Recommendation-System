@@ -1,0 +1,301 @@
+movie_title,genre,release_year,imdb_rating,runtime_min
+The Shawshank Redemption,Drama,1994,9.3,142
+The Godfather,Crime,1972,9.2,175
+The Dark Knight,Action,2008,9.0,152
+The Godfather Part II,Crime,1974,9.0,202
+12 Angry Men,Drama,1957,9.0,96
+Schindler's List,Drama,1993,9.0,195
+The Lord of the Rings: The Return of the King,Fantasy,2003,9.0,201
+Pulp Fiction,Crime,1994,8.9,154
+The Lord of the Rings: The Fellowship of the Ring,Fantasy,2001,8.9,178
+"The Good, the Bad and the Ugly",Western,1966,8.8,178
+Forrest Gump,Drama,1994,8.8,142
+The Lord of the Rings: The Two Towers,Fantasy,2002,8.8,179
+Fight Club,Drama,1999,8.8,139
+Inception,Sci-Fi,2010,8.8,148
+Star Wars: Episode V - The Empire Strikes Back,Sci-Fi,1980,8.7,124
+The Matrix,Sci-Fi,1999,8.7,136
+Goodfellas,Crime,1990,8.7,145
+One Flew Over the Cuckoo's Nest,Drama,1975,8.7,133
+Se7en,Thriller,1995,8.6,127
+Interstellar,Sci-Fi,2014,8.7,169
+It's a Wonderful Life,Drama,1946,8.6,130
+Seven Samurai,Action,1954,8.6,207
+The Silence of the Lambs,Thriller,1991,8.6,118
+Saving Private Ryan,War,1998,8.6,169
+City of God,Crime,2002,8.6,130
+Life Is Beautiful,Comedy,1997,8.6,116
+The Green Mile,Drama,1999,8.6,189
+Star Wars: Episode IV - A New Hope,Sci-Fi,1977,8.6,121
+Terminator 2: Judgment Day,Action,1991,8.6,137
+Back to the Future,Sci-Fi,1985,8.5,116
+Spirited Away,Animation,2001,8.6,125
+The Pianist,Drama,2002,8.5,150
+Psycho,Horror,1960,8.5,109
+Parasite,Thriller,2019,8.5,132
+Gladiator,Action,2000,8.5,155
+The Lion King,Animation,1994,8.5,88
+Léon: The Professional,Action,1994,8.5,110
+American History X,Drama,1998,8.5,119
+The Departed,Crime,2006,8.5,151
+Whiplash,Drama,2014,8.5,106
+The Prestige,Mystery,2006,8.5,130
+The Usual Suspects,Mystery,1995,8.5,106
+Casablanca,Romance,1942,8.5,102
+Grave of the Fireflies,Animation,1988,8.5,89
+Harakiri,Action,1962,8.6,133
+The Intouchables,Comedy,2011,8.5,112
+Modern Times,Comedy,1936,8.5,87
+Once Upon a Time in the West,Western,1968,8.5,165
+Rear Window,Mystery,1954,8.5,112
+Alien,Sci-Fi,1979,8.5,117
+City Lights,Romance,1931,8.5,87
+Cinema Paradiso,Drama,1988,8.5,155
+Apocalypse Now,War,1979,8.4,147
+Memento,Mystery,2000,8.4,113
+Raiders of the Lost Ark,Adventure,1981,8.4,115
+Django Unchained,Western,2012,8.5,165
+WALL·E,Animation,2008,8.4,98
+The Lives of Others,Thriller,2006,8.4,137
+Sunset Blvd.,Drama,1950,8.4,110
+Paths of Glory,War,1957,8.4,88
+The Shining,Horror,1980,8.4,146
+The Great Dictator,Comedy,1940,8.4,125
+Avengers: Infinity War,Action,2018,8.4,149
+Witness for the Prosecution,Mystery,1957,8.4,116
+Aliens,Sci-Fi,1986,8.4,137
+Spider-Man: Into the Spider-Verse,Animation,2018,8.4,117
+American Beauty,Drama,1999,8.3,122
+Dr. Strangelove,Comedy,1964,8.4,95
+The Dark Knight Rises,Action,2012,8.4,164
+Oldboy,Thriller,2003,8.3,120
+Inglourious Basterds,War,2009,8.4,153
+Amadeus,Drama,1984,8.4,160
+Coco,Animation,2017,8.4,105
+Toy Story,Animation,1995,8.3,81
+Joker,Crime,2019,8.4,122
+Braveheart,Action,1995,8.3,178
+Das Boot,War,1981,8.4,149
+Avengers: Endgame,Action,2019,8.4,181
+Princess Mononoke,Animation,1997,8.3,134
+Once Upon a Time in America,Crime,1984,8.3,229
+Good Will Hunting,Drama,1997,8.3,126
+Your Name.,Animation,2016,8.4,106
+Requiem for a Dream,Drama,2000,8.3,102
+Singin' in the Rain,Romance,1952,8.3,103
+3 Idiots,Comedy,2009,8.4,170
+Toy Story 3,Animation,2010,8.3,103
+Star Wars: Episode VI - Return of the Jedi,Sci-Fi,1983,8.3,131
+Eternal Sunshine of the Spotless Mind,Romance,2004,8.3,108
+2001: A Space Odyssey,Sci-Fi,1968,8.3,149
+Reservoir Dogs,Crime,1992,8.3,99
+Hunt for the Wilderpeople,Adventure,2016,7.8,101
+Lawrence of Arabia,Adventure,1962,8.3,218
+Citizen Kane,Drama,1941,8.3,119
+Vertigo,Mystery,1958,8.3,128
+North by Northwest,Thriller,1959,8.3,136
+A Clockwork Orange,Sci-Fi,1971,8.3,136
+Full Metal Jacket,War,1987,8.3,116
+Scarface,Crime,1983,8.3,170
+Amélie,Romance,2001,8.3,122
+Snatch,Crime,2000,8.2,102
+Taxi Driver,Crime,1976,8.2,114
+To Kill a Mockingbird,Drama,1962,8.3,129
+The Sting,Crime,1973,8.3,129
+Up,Animation,2009,8.3,96
+Heat,Crime,1995,8.3,170
+L.A. Confidential,Crime,1997,8.2,138
+Die Hard,Action,1988,8.2,132
+Indiana Jones and the Last Crusade,Adventure,1989,8.2,127
+Batman Begins,Action,2005,8.2,140
+Downfall,War,2004,8.2,156
+Dangal,Drama,2016,8.3,161
+Taare Zameen Par,Drama,2007,8.3,165
+Oppenheimer,Drama,2023,8.3,180
+Dune: Part Two,Sci-Fi,2024,8.5,166
+Spider-Man: Across the Spider-Verse,Animation,2023,8.6,140
+Top Gun: Maverick,Action,2022,8.2,130
+Dune,Sci-Fi,2021,8.0,155
+The Batman,Action,2022,7.8,176
+Everything Everywhere All at Once,Sci-Fi,2022,7.8,139
+Barbie,Comedy,2023,6.8,114
+Avatar,Sci-Fi,2009,7.9,162
+Avatar: The Way of Water,Sci-Fi,2022,7.5,192
+Titanic,Romance,1997,7.9,194
+Jurassic Park,Adventure,1993,8.2,127
+E.T. the Extra-Terrestrial,Sci-Fi,1982,7.9,115
+Jaws,Thriller,1975,8.1,124
+Rocky,Drama,1976,8.1,120
+The Terminator,Sci-Fi,1984,8.1,107
+Blade Runner,Sci-Fi,1982,8.1,117
+Blade Runner 2049,Sci-Fi,2017,8.0,164
+Mad Max: Fury Road,Action,2015,8.1,120
+John Wick,Action,2014,7.4,101
+John Wick: Chapter 4,Action,2023,7.7,169
+The Wolf of Wall Street,Crime,2013,8.2,180
+Shutter Island,Mystery,2010,8.2,138
+Catch Me If You Can,Crime,2002,8.1,141
+The Revenant,Adventure,2015,8.0,156
+The Martian,Sci-Fi,2015,8.0,144
+Arrival,Sci-Fi,2016,7.9,116
+Ex Machina,Sci-Fi,2014,7.7,108
+Her,Romance,2013,8.0,126
+Gravity,Sci-Fi,2013,7.7,91
+Gone Girl,Thriller,2014,8.1,149
+Prisoners,Thriller,2013,8.2,153
+Zodiac,Mystery,2007,7.7,157
+The Social Network,Drama,2010,7.8,120
+No Country for Old Men,Crime,2007,8.2,122
+There Will Be Blood,Drama,2007,8.2,158
+Fargo,Crime,1996,8.1,98
+The Big Lebowski,Comedy,1998,8.1,117
+The Truman Show,Drama,1998,8.2,103
+Groundhog Day,Comedy,1993,8.0,101
+Monty Python and the Holy Grail,Comedy,1975,8.2,91
+Superbad,Comedy,2007,7.6,113
+The Hangover,Comedy,2009,7.7,100
+Step Brothers,Comedy,2008,6.9,98
+Mean Girls,Comedy,2004,7.1,97
+Clueless,Comedy,1995,6.9,97
+Home Alone,Comedy,1990,7.7,103
+Elf,Comedy,2003,7.1,97
+The Grand Budapest Hotel,Comedy,2014,8.1,99
+Knives Out,Mystery,2019,7.9,130
+Glass Onion,Mystery,2022,7.1,139
+Jojo Rabbit,Comedy,2019,7.9,108
+La La Land,Romance,2016,8.0,128
+Pride & Prejudice,Romance,2005,7.8,129
+The Notebook,Romance,2004,7.8,123
+Before Sunrise,Romance,1995,8.1,101
+Before Sunset,Romance,2004,8.1,80
+Call Me by Your Name,Romance,2017,7.8,132
+Past Lives,Romance,2023,7.8,106
+Crazy Rich Asians,Romance,2018,6.9,120
+Notting Hill,Romance,1999,7.2,124
+10 Things I Hate About You,Romance,1999,7.3,97
+Harry Potter and the Sorcerer's Stone,Fantasy,2001,7.6,152
+Harry Potter and the Chamber of Secrets,Fantasy,2002,7.4,161
+Harry Potter and the Prisoner of Azkaban,Fantasy,2004,7.9,142
+Harry Potter and the Goblet of Fire,Fantasy,2005,7.7,157
+Harry Potter and the Order of the Phoenix,Fantasy,2007,7.5,138
+Harry Potter and the Half-Blood Prince,Fantasy,2009,7.6,153
+Harry Potter and the Deathly Hallows: Part 1,Fantasy,2010,7.7,146
+Harry Potter and the Deathly Hallows: Part 2,Fantasy,2011,8.1,130
+Pirates of the Caribbean: The Curse of the Black Pearl,Adventure,2003,8.1,143
+Pirates of the Caribbean: Dead Man's Chest,Adventure,2006,7.4,151
+Pan's Labyrinth,Fantasy,2006,8.2,118
+The Princess Bride,Fantasy,1987,8.0,98
+Edward Scissorhands,Fantasy,1990,7.9,105
+Big Fish,Fantasy,2003,8.0,125
+Iron Man,Action,2008,7.9,126
+The Avengers,Action,2012,8.0,143
+Captain America: The Winter Soldier,Action,2014,7.7,136
+Guardians of the Galaxy,Sci-Fi,2014,8.0,121
+Thor: Ragnarok,Action,2017,7.9,130
+Black Panther,Action,2018,7.3,134
+Spider-Man: No Way Home,Action,2021,8.2,148
+Logan,Action,2017,8.1,137
+Deadpool,Action,2016,8.0,108
+Deadpool & Wolverine,Action,2024,7.6,128
+Wonder Woman,Action,2017,7.3,141
+Casino Royale,Action,2006,8.0,144
+Skyfall,Action,2012,7.8,143
+Mission: Impossible - Fallout,Action,2018,7.7,147
+Mission: Impossible - Dead Reckoning Part One,Action,2023,7.6,163
+The Bourne Identity,Action,2002,7.8,119
+The Bourne Ultimatum,Action,2007,8.0,115
+Kill Bill: Vol. 1,Action,2003,8.2,111
+Kill Bill: Vol. 2,Action,2004,8.0,137
+"Crouching Tiger, Hidden Dragon",Action,2000,7.9,120
+Ip Man,Action,2008,8.0,106
+RRR,Action,2022,7.8,187
+Baahubali: The Beginning,Action,2015,8.0,159
+Baahubali 2: The Conclusion,Action,2017,8.2,167
+K.G.F: Chapter 2,Action,2022,8.2,168
+Drishyam,Thriller,2015,8.2,163
+Andhadhun,Thriller,2018,8.2,139
+Tumbbad,Horror,2018,8.2,104
+Gangs of Wasseypur,Crime,2012,8.2,321
+Lagaan,Drama,2001,8.1,224
+Dil Chahta Hai,Comedy,2001,8.1,183
+Zindagi Na Milegi Dobara,Adventure,2011,8.2,155
+Queen,Comedy,2013,8.1,146
+Bajrangi Bhaijaan,Drama,2015,8.1,163
+PK,Comedy,2014,8.1,153
+Swades,Drama,2004,8.2,210
+Chak De! India,Drama,2007,8.1,153
+Jawan,Action,2023,7.0,169
+Pathaan,Action,2023,5.9,146
+Get Out,Horror,2017,7.8,104
+A Quiet Place,Horror,2018,7.5,90
+Hereditary,Horror,2018,7.3,127
+Midsommar,Horror,2019,7.1,148
+The Conjuring,Horror,2013,7.5,112
+It,Horror,2017,7.3,135
+The Exorcist,Horror,1973,8.1,122
+Halloween,Horror,1978,7.7,91
+Scream,Horror,1996,7.4,111
+The Sixth Sense,Mystery,1999,8.2,107
+Train to Busan,Horror,2016,7.6,118
+Shaun of the Dead,Comedy,2004,7.9,99
+Hot Fuzz,Comedy,2007,7.8,121
+Finding Nemo,Animation,2003,8.2,100
+The Incredibles,Animation,2004,8.0,115
+Ratatouille,Animation,2007,8.1,111
+Inside Out,Animation,2015,8.1,95
+Inside Out 2,Animation,2024,7.6,96
+Soul,Animation,2020,8.0,100
+"Monsters, Inc.",Animation,2001,8.1,92
+Shrek,Animation,2001,7.9,90
+Shrek 2,Animation,2004,7.3,93
+Kung Fu Panda,Animation,2008,7.6,92
+How to Train Your Dragon,Animation,2010,8.1,98
+Zootopia,Animation,2016,8.0,108
+Frozen,Animation,2013,7.4,102
+Moana,Animation,2016,7.6,107
+Encanto,Animation,2021,7.2,102
+Beauty and the Beast,Animation,1991,8.0,84
+Aladdin,Animation,1992,8.0,90
+Mulan,Animation,1998,7.7,87
+The Iron Giant,Animation,1999,8.1,86
+Akira,Animation,1988,8.0,124
+Howl's Moving Castle,Animation,2004,8.2,119
+My Neighbor Totoro,Animation,1988,8.1,86
+A Silent Voice,Animation,2016,8.1,130
+Suzume,Animation,2022,7.6,122
+The Boy and the Heron,Animation,2023,7.4,124
+Puss in Boots: The Last Wish,Animation,2022,7.8,102
+Klaus,Animation,2019,8.2,96
+Dunkirk,War,2017,7.8,106
+1917,War,2019,8.2,119
+Hacksaw Ridge,War,2016,8.1,139
+All Quiet on the Western Front,War,2022,7.8,148
+Black Hawk Down,War,2001,7.7,144
+Platoon,War,1986,8.1,120
+Unforgiven,Western,1992,8.2,130
+Tombstone,Western,1993,7.8,130
+True Grit,Western,2010,7.6,110
+The Hateful Eight,Western,2015,7.8,168
+Slumdog Millionaire,Drama,2008,8.0,120
+Million Dollar Baby,Drama,2004,8.1,132
+A Beautiful Mind,Drama,2001,8.2,135
+The Pursuit of Happyness,Drama,2006,8.0,117
+Dead Poets Society,Drama,1989,8.1,128
+Rain Man,Drama,1988,8.0,133
+Green Book,Drama,2018,8.2,130
+Moonlight,Drama,2016,7.4,111
+Spotlight,Drama,2015,8.1,129
+12 Years a Slave,Drama,2013,8.1,134
+Room,Drama,2015,8.1,118
+Manchester by the Sea,Drama,2016,7.8,137
+Marriage Story,Drama,2019,7.9,137
+The Father,Drama,2020,8.2,97
+Sound of Metal,Drama,2019,7.7,120
+Ford v Ferrari,Action,2019,8.1,152
+Rush,Drama,2013,8.1,123
+Moneyball,Drama,2011,7.6,133
+The Imitation Game,Drama,2014,8.0,114
+The Theory of Everything,Drama,2014,7.7,123
+Bohemian Rhapsody,Drama,2018,7.9,134
+Rocketman,Drama,2019,7.3,121
+Elvis,Drama,2022,7.3,159
